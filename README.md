@@ -2,7 +2,7 @@
 
 **A game engine on the Deno + JavaScript stack — build your game into a single native exe with one button. No toolchains, no Python, no installers.**
 
-> **Status: pre-alpha (v0.2.5-pre-alpha).** Things work, things may change. Feedback welcome.
+> **Status: pre-alpha (v0.2.4-pre-alpha).** Things work, things may change. Feedback welcome.
 >
 > **0.2.3 — "materials and 3D."** Materials became live project assets with their own Inspector editor and viewer — one shared file, no per-scene copies. 3D arrived: assets and entities preview in a real 3D viewport (rendering by [Orillusion](https://www.orillusion.com/)), GLB models import with quarantine for broken files, and the project graph turned into a scene surface (context menu, camera, guarded delete, start scene).
 
